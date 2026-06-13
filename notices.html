@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official Notice Board of Government Higher Secondary School (GHSS) Nara Amazai Haripur. Find exam schedules, school holiday details, and admission updates.">
+  <title>Notice Board - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--text-white); text-align: center;">
+      <div class="container animate-fade-in">
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.5rem;">Notice Board</h1>
+        <p style="font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">Official notices, holiday updates, exam dates, and admission announcements.</p>
+      </div>
+    </section>
+
+    <!-- Notice list -->
+    <section class="section">
+      <div class="container">
+        <div style="display: flex; flex-direction: column; gap: 2rem; max-width: 900px; margin: 0 auto;" id="notices-list-container">
+          <!-- Skeletons loaded while fetching -->
+          <div class="card notice-card">
+            <div class="skeleton skeleton-text short" style="width: 30%;"></div>
+            <div class="skeleton skeleton-text title" style="width: 70%;"></div>
+            <div class="skeleton skeleton-text" style="width: 100%;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+          </div>
+          <div class="card notice-card">
+            <div class="skeleton skeleton-text short" style="width: 30%;"></div>
+            <div class="skeleton skeleton-text title" style="width: 70%;"></div>
+            <div class="skeleton skeleton-text" style="width: 100%;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/notices.js"></script>
+</body>
+</html>

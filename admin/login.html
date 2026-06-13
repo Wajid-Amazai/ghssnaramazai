@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - GHSS Nara Amazai Haripur</title>
+    <meta name="description" content="Admin Portal - GHSS Nara Amazai">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="admin-login" style="background: linear-gradient(135deg, #003d82 0%, #0056b3 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center;">
+    
+    <div class="login-container" style="width: 100%; max-width: 400px; padding: 2rem;">
+        <div class="login-card" style="background: white; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); padding: 3rem; text-align: center;">
+            
+            <!-- Logo -->
+            <div style="margin-bottom: 2rem;">
+                <div style="width: 80px; height: 80px; margin: 0 auto 1rem; background: linear-gradient(135deg, #003d82, #0056b3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 2.5rem;">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h1 style="color: #003d82; margin: 0 0 0.5rem; font-size: 1.8rem;">Admin Portal</h1>
+                <p style="color: #666; margin: 0;">GHSS Nara Amazai Haripur</p>
+            </div>
+
+            <!-- Alert Container -->
+            <div id="alertContainer" style="margin-bottom: 1.5rem;"></div>
+
+            <!-- Login Form -->
+            <form id="adminLoginForm" style="text-align: left;">
+                
+                <div class="form-group">
+                    <label class="form-label" for="adminEmail">
+                        <i class="fas fa-envelope"></i> Email Address
+                    </label>
+                    <input 
+                        type="email" 
+                        id="adminEmail" 
+                        class="form-control" 
+                        placeholder="admin@ghss.edu" 
+                        required 
+                        autocomplete="email"
+                    >
+                    <small class="form-help">Test: admin@ghss.edu.pk</small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="adminPassword">
+                        <i class="fas fa-lock"></i> Password
+                    </label>
+                    <input 
+                        type="password" 
+                        id="adminPassword" 
+                        class="form-control" 
+                        placeholder="Enter your password" 
+                        required 
+                        autocomplete="current-password"
+                    >
+                    <small class="form-help">Test: admin123</small>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                    <input type="checkbox" id="rememberMe" style="width: 18px; height: 18px; margin-right: 0.5rem;">
+                    <label for="rememberMe" style="margin: 0; color: #666; cursor: pointer;">Remember me</label>
+                </div>
+
+                <button type="submit" id="loginBtn" class="btn btn-primary btn-block" style="width: 100%; padding: 0.75rem; font-weight: 700; font-size: 1rem;">
+                    <i class="fas fa-sign-in-alt"></i> Sign In
+                </button>
+            </form>
+
+            <!-- Divider -->
+            <div style="margin: 2rem 0; position: relative;">
+                <div style="border-top: 1px solid #ddd;"></div>
+                <span style="position: absolute; left: 50%; top: -12px; transform: translateX(-50%); background: white; padding: 0 0.5rem; color: #999; font-size: 0.85rem;">OR</span>
+            </div>
+
+            <!-- Demo Credentials -->
+            <div style="background: #f0f4f8; padding: 1.5rem; border-radius: 8px; margin-bottom: 1.5rem; text-align: left;">
+                <p style="margin: 0 0 1rem; font-weight: 600; color: #003d82; font-size: 0.9rem;">
+                    <i class="fas fa-info-circle"></i> Demo Credentials (Mock Mode)
+                </p>
+                <p style="margin: 0.5rem 0; color: #666; font-size: 0.85rem;">
+                    <strong>Email:</strong> admin@ghss.edu.pk
+                </p>
+                <p style="margin: 0; color: #666; font-size: 0.85rem;">
+                    <strong>Password:</strong> admin123
+                </p>
+                <small style="color: #999; display: block; margin-top: 0.5rem;">
+                    ℹ️ Replace Firebase config in js/firebase-config.js to use real Firebase authentication
+                </small>
+            </div>
+
+            <!-- Footer -->
+            <p style="color: #999; font-size: 0.85rem; margin: 0;">
+                <i class="fas fa-shield-alt"></i> Secure Admin Portal
+                <br>
+                <a href="../index.html" style="color: #003d82; text-decoration: none;">← Back to Website</a>
+            </p>
+
+        </div>
+
+        <!-- Security Note -->
+        <div style="margin-top: 2rem; padding: 1rem; background: rgba(255,255,255,0.1); border-radius: 8px; color: white; font-size: 0.85rem; text-align: center;">
+            <i class="fas fa-lock"></i> This portal requires authentication. Only authorized administrators can access.
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+
+    <style>
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .login-card {
+            animation: slideUp 0.5s ease;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #003d82;
+            box-shadow: 0 0 0 3px rgba(0, 61, 130, 0.1);
+        }
+
+        .form-control::placeholder {
+            color: #ccc;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #003d82;
+        }
+
+        .form-help {
+            display: block;
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+        }
+
+        .btn-block {
+            width: 100% !important;
+        }
+    </style>
+</body>
+</html>

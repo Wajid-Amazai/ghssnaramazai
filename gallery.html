@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse pictures of sports events, national day functions, computer labs, and campus building spaces at Government Higher Secondary School (GHSS) Nara Amazai Haripur.">
+  <title>Gallery - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  
+  <style>
+    /* Category Filter Tabs Custom CSS */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+    
+    .filter-tab {
+      background-color: var(--surface-color);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      padding: 0.6rem 1.5rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+    
+    .filter-tab:hover {
+      background-color: var(--surface-alt);
+      border-color: var(--primary-light);
+    }
+    
+    .filter-tab.active {
+      background-color: var(--primary-color);
+      color: var(--text-white);
+      border-color: var(--primary-color);
+      box-shadow: 0 4px 10px rgba(26,58,107,0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--text-white); text-align: center;">
+      <div class="container animate-fade-in">
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.5rem;">School Photo Gallery</h1>
+        <p style="font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">Browse captured moments of campus life, science labs, sport championships, and annual ceremonies.</p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+      <div class="container">
+        
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs" id="gallery-tabs">
+          <button class="filter-tab active" data-category="all">All Photos</button>
+          <button class="filter-tab" data-category="Building">School Building</button>
+          <button class="filter-tab" data-category="Classrooms">Labs & Classrooms</button>
+          <button class="filter-tab" data-category="Sports">Sports Events</button>
+          <button class="filter-tab" data-category="Functions">Ceremonies & Functions</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid-3" id="gallery-grid-container" style="gap: 2rem;">
+          <!-- Skeletons loaded while fetching -->
+          <div class="card skeleton" style="height: 280px;"></div>
+          <div class="card skeleton" style="height: 280px;"></div>
+          <div class="card skeleton" style="height: 280px;"></div>
+        </div>
+        
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal (For Full-Screen Image View) -->
+  <div id="gallery-lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightbox-close">&times;</button>
+    <img src="" alt="Full size view" class="lightbox-img" id="lightbox-img">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/gallery.js"></script>
+</body>
+</html>

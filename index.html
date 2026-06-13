@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of Government Higher Secondary School (GHSS) Nara Amazai, Haripur. Providing quality secondary & higher secondary education since 1965.">
+  <title>Home - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section flex-center">
+      <div class="container animate-slide-up" style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem;">
+        <span class="badge badge-accent" style="font-size: 0.9rem; padding: 0.5rem 1.25rem;">Est. 1965</span>
+        <h1 style="font-size: clamp(2rem, 5vw, 3.8rem); font-family: var(--font-headings); font-weight: 800; line-height: 1.15; max-width: 900px; text-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+          Welcome to Govt. Higher Secondary School Nara Amazai
+        </h1>
+        <p class="urdu-text" style="
+  font-size: 1.8rem;
+  margin: 0.5rem 0;
+  color: var(--accent-color);
+  -webkit-text-stroke: 0.3px white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+">
+  علم بڑی دولت ہے
+</p>
+
+<p style="
+  font-size: 1.2rem;
+  max-width: 650px;
+  opacity: 0.9;
+  font-weight: 400;
+  color: #fff9c4;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+">
+  Nurturing minds, fostering character, and building the future leaders of Pakistan. Discover our legacy of academic excellence in Haripur.
+</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
+          <a href="./about.html" class="btn btn-accent btn-lg">Explore Our History</a>
+          <a href="./contact.html" class="btn btn-outline btn-lg">Contact School</a>
+        </div>
+      </div>
+      
+      <!-- Wave Divider removed per request -->
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="section" style="padding-top: 4rem; padding-bottom: 4rem;">
+      <div class="container">
+        <div class="grid-4" id="stats-container">
+          <div class="stat-item">
+            <div class="stat-number" id="stat-students">850+</div>
+            <div class="stat-label">Students enrolled</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat-teachers">35+</div>
+            <div class="stat-label">Qualified Teachers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat-classes">6th - 12th</div>
+            <div class="stat-label">Classes Offered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" id="stat-years">50+</div>
+            <div class="stat-label">Years of Legacy</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principal & VP Previews -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">School Leadership</span>
+          <h2 class="section-title">Message from the Administration</h2>
+        </div>
+        
+        <div style="display: flex; flex-direction: column; gap: 4rem;">
+          <!-- Principal Message -->
+          <div class="principal-message-card" id="principal-card">
+            <div class="principal-img-area">
+              <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=600" alt="Principal Photo" id="principal-photo" onerror="this.src='https://placehold.co/400x500/1a3a6b/ffffff?text=Principal'">
+            </div>
+            <div class="principal-text-area">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p class="principal-quote" id="principal-msg-text">Loading message...</p>
+              <div class="principal-meta">
+                <h4 class="principal-name" id="principal-name">Loading Principal...</h4>
+                <p class="principal-title">Principal, GHSS Nara Amazai</p>
+                <a href="./administration.html" class="btn btn-primary btn-sm" style="margin-top: 1.5rem;">Read Full Message</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vice Principal Preview -->
+          <div class="principal-message-card" style="flex-direction: row-reverse;" id="vp-card">
+            <div class="principal-img-area">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=600" alt="Vice Principal Photo" id="vp-photo" onerror="this.src='https://placehold.co/400x500/1a3a6b/ffffff?text=Vice+Principal'">
+            </div>
+            <div class="principal-text-area">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p class="principal-quote" id="vp-msg-text">Loading message...</p>
+              <div class="principal-meta">
+                <h4 class="principal-name" id="vp-name">Loading Vice Principal...</h4>
+                <p class="principal-title">Vice Principal, GHSS Nara Amazai</p>
+                <a href="./administration.html" class="btn btn-secondary btn-sm" style="margin-top: 1.5rem;">Read Full Message</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices & Achievements Grid -->
+    <section class="section">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1.3fr 1.7fr; gap: 4rem;" class="grid-2">
+          
+          <!-- Notice Board Preview -->
+          <div>
+            <div class="section-header text-left" style="margin-bottom: 2.5rem;">
+              <span class="section-subtitle">Announcement Desk</span>
+              <h2 class="section-title">Latest Notices</h2>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;" id="home-notices-container">
+              <!-- Skeletons loaded via JS -->
+              <div class="card notice-card">
+                <div class="skeleton skeleton-text short"></div>
+                <div class="skeleton skeleton-text title"></div>
+                <div class="skeleton skeleton-text"></div>
+              </div>
+            </div>
+            <a href="./notices.html" class="btn btn-secondary" style="width: 100%; margin-top: 2rem;">View All Announcements</a>
+          </div>
+
+          <!-- Achievements Preview -->
+          <div>
+            <div class="section-header text-left" style="margin-bottom: 2.5rem;">
+              <span class="section-subtitle">Our Pride</span>
+              <h2 class="section-title">Recent Achievements</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr; gap: 2rem;" id="home-achievements-container">
+              <!-- Skeletons loaded via JS -->
+              <div class="card" style="height: 350px; display: flex; flex-direction: column;">
+                <div class="skeleton skeleton-image" style="height: 200px;"></div>
+                <div style="padding: 1.5rem;">
+                  <div class="skeleton skeleton-text title"></div>
+                  <div class="skeleton skeleton-text"></div>
+                </div>
+              </div>
+            </div>
+            <a href="./achievements.html" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">View All Achievements</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links Grid -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Direct Access</span>
+          <h2 class="section-title">Student & Parent Portal</h2>
+        </div>
+        
+        <div class="grid-3">
+          <a href="./books.html" class="card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem;">
+            <div class="book-icon" style="width: 60px; height: 60px; font-size: 2rem; background-color: rgba(240, 192, 64, 0.1); color: var(--accent-dark);"><i class="fas fa-book-open"></i></div>
+            <h3>Syllabus & Notes</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">Download textbooks, course material, assignments, and past papers easily.</p>
+            <span style="font-weight: 700; color: var(--primary-light);">Access Files <i class="fas fa-arrow-right" style="font-size: 0.8rem; margin-left: 0.25rem;"></i></span>
+          </a>
+
+          <a href="./results.html" class="card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem;">
+            <div class="book-icon" style="width: 60px; height: 60px; font-size: 2rem; background-color: rgba(16, 185, 129, 0.1); color: var(--success-color);"><i class="fas fa-file-invoice"></i></div>
+            <h3>Class Exam Results</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">View and download class-wise annual and mid-term exam sheets.</p>
+            <span style="font-weight: 700; color: var(--primary-light);">Check Results <i class="fas fa-arrow-right" style="font-size: 0.8rem; margin-left: 0.25rem;"></i></span>
+          </a>
+
+          <a href="./gallery.html" class="card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem;">
+            <div class="book-icon" style="width: 60px; height: 60px; font-size: 2rem; background-color: rgba(96, 165, 250, 0.18); color: var(--primary-light);"><i class="fas fa-images"></i></div>
+            <h3>Photo Gallery</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">Browse pictures of school sports, functions, class labs, and events.</p>
+            <span style="font-weight: 700; color: var(--primary-light);">Open Gallery <i class="fas fa-arrow-right" style="font-size: 0.8rem; margin-left: 0.25rem;"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/home.js"></script>
+</body>
+</html>

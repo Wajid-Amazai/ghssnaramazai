@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View the directory of highly qualified teachers and academic staff at Government Higher Secondary School (GHSS) Nara Amazai Haripur.">
+  <title>Staff Directory - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--text-white); text-align: center;">
+      <div class="container animate-fade-in">
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.5rem;">Our Teaching Faculty</h1>
+        <p style="font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">Dedicated, experienced, and highly qualified academic staff committed to student growth.</p>
+      </div>
+    </section>
+
+    <!-- Search & Filter Controls -->
+    <section style="padding: 2.5rem 0; background-color: var(--surface-color); border-bottom: 1px solid var(--border-light);">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between;">
+          <div style="flex: 1; min-width: 280px; position: relative;">
+            <span style="position: absolute; left: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--text-light);"><i class="fas fa-search"></i></span>
+            <input type="text" id="staff-search" class="form-control" placeholder="Search by teacher name, subject, or designation..." style="padding-left: 3rem;">
+          </div>
+          
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <select id="staff-filter-designation" class="form-control" style="width: auto; min-width: 180px;">
+              <option value="all">All Designations</option>
+              <option value="sst">SST Teachers</option>
+              <option value="pet">Physical Instructor (PET)</option>
+              <option value="ct">CT Teachers</option>
+              <option value="at">AT / TT (Languages)</option>
+              <option value="other">Other Staff</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Staff Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-4" id="staff-grid-container">
+          <!-- Skeletons loaded while fetching -->
+          <div class="card staff-card">
+            <div class="skeleton skeleton-circle" style="width: 130px; height: 130px; margin-bottom: 1.5rem;"></div>
+            <div class="skeleton skeleton-text title" style="width: 80%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 60%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%;"></div>
+          </div>
+          <div class="card staff-card">
+            <div class="skeleton skeleton-circle" style="width: 130px; height: 130px; margin-bottom: 1.5rem;"></div>
+            <div class="skeleton skeleton-text title" style="width: 80%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 60%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%;"></div>
+          </div>
+          <div class="card staff-card">
+            <div class="skeleton skeleton-circle" style="width: 130px; height: 130px; margin-bottom: 1.5rem;"></div>
+            <div class="skeleton skeleton-text title" style="width: 80%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 60%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%;"></div>
+          </div>
+          <div class="card staff-card">
+            <div class="skeleton skeleton-circle" style="width: 130px; height: 130px; margin-bottom: 1.5rem;"></div>
+            <div class="skeleton skeleton-text title" style="width: 80%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 60%; margin-bottom: 0.5rem;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/staff.js"></script>
+</body>
+</html>

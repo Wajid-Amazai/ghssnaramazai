@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download school textbooks, revision notes, homework assignments, and board past papers for classes 6th to 12th at GHSS Nara Amazai Haripur.">
+  <title>Syllabus & Notes - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--text-white); text-align: center;">
+      <div class="container animate-fade-in">
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.5rem;">Syllabus & Educational Notes</h1>
+        <p style="font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">Access free course materials, textbooks, assignments, and past exam papers compiled by our faculty.</p>
+      </div>
+    </section>
+
+    <!-- Filter Bar Controls -->
+    <section style="padding: 2.5rem 0; background-color: var(--surface-color); border-bottom: 1px solid var(--border-light);">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between;">
+          <!-- Search box -->
+          <div style="flex: 1.5; min-width: 250px; position: relative;">
+            <span style="position: absolute; left: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--text-light);"><i class="fas fa-search"></i></span>
+            <input type="text" id="book-search" class="form-control" placeholder="Search by book title or subject..." style="padding-left: 3rem;">
+          </div>
+          
+          <!-- Class dropdown -->
+          <div style="flex: 0.8; min-width: 150px;">
+            <select id="book-filter-class" class="form-control">
+              <option value="all">All Classes</option>
+              <option value="6th">Class 6th</option>
+              <option value="7th">Class 7th</option>
+              <option value="8th">Class 8th</option>
+              <option value="9th">Class 9th</option>
+              <option value="10th">Class 10th</option>
+              <option value="11th">Class 11th (1st Year)</option>
+              <option value="12th">Class 12th (2nd Year)</option>
+            </select>
+          </div>
+
+          <!-- Type filter dropdown -->
+          <div style="flex: 0.8; min-width: 150px;">
+            <select id="book-filter-type" class="form-control">
+              <option value="all">All Types</option>
+              <option value="Books">Textbooks</option>
+              <option value="Notes">Revision Notes</option>
+              <option value="Assignments">Assignments</option>
+              <option value="PastPapers">Past Papers</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Books Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-3" id="books-grid-container">
+          <!-- Skeletons loaded while fetching -->
+          <div class="card book-card">
+            <div class="skeleton skeleton-circle" style="width: 50px; height: 50px;"></div>
+            <div class="skeleton skeleton-text title" style="width: 70%; margin-top: 1rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%; margin-top: 1rem;"></div>
+          </div>
+          <div class="card book-card">
+            <div class="skeleton skeleton-circle" style="width: 50px; height: 50px;"></div>
+            <div class="skeleton skeleton-text title" style="width: 70%; margin-top: 1rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%; margin-top: 1rem;"></div>
+          </div>
+          <div class="card book-card">
+            <div class="skeleton skeleton-circle" style="width: 50px; height: 50px;"></div>
+            <div class="skeleton skeleton-text title" style="width: 70%; margin-top: 1rem;"></div>
+            <div class="skeleton skeleton-text" style="width: 90%;"></div>
+            <div class="skeleton skeleton-text short" style="width: 40%; margin-top: 1rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/books.js"></script>
+</body>
+</html>

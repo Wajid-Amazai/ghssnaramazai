@@ -1,0 +1,202 @@
+/* ==========================================================================
+   GHSS Nara Amazai Haripur - Responsive Styles & Mobile Navigation
+   ========================================================================== */
+
+/* ==========================================================================
+   Desktop / Large Tablets (max-width: 1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  html {
+    font-size: 15px;
+  }
+  
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+  
+  .principal-message-card {
+    flex-direction: column;
+  }
+  
+  .principal-img-area {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    height: 350px;
+  }
+  
+  .principal-text-area {
+    padding: 3rem;
+  }
+}
+
+/* ==========================================================================
+   Tablets / Phones (max-width: 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  /* Grid Layout Shifts */
+  .grid-3, .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .section {
+    padding: 4rem 0;
+  }
+  
+  .section-alt {
+    padding: 4rem 0;
+  }
+
+  /* Header Top details (Hide social links/some details on mobile) */
+  .header-top-info {
+    font-size: 0.8rem;
+    gap: 0.75rem;
+  }
+  
+  .header-top-socials {
+    display: none;
+  }
+  
+  /* Mobile Navigation */
+  .menu-toggle {
+    display: block;
+    z-index: 1001;
+  }
+  
+  /* Hamburger animation active state */
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 130px;
+    right: -100%;
+    width: 280px;
+    max-height: calc(100vh - 130px);
+    background-color: var(--surface-color);
+    box-shadow: -5px 0 25px rgba(15, 23, 42, 0.15);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2.5rem 2.5rem 2.5rem 2.5rem;
+    gap: 1.5rem;
+    transition: right var(--transition-normal);
+    z-index: 1000;
+  }
+  
+  .nav-menu.active {
+    right: 0;
+  }
+  
+  .nav-link {
+    font-size: 1.15rem;
+    width: 100%;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-light);
+  }
+  
+  .nav-link::after {
+    display: none; /* Disable hover underline effect on mobile */
+  }
+  
+  .logo-title {
+    font-size: 1.15rem;
+  }
+  
+  .logo-subtitle {
+    font-size: 0.65rem;
+  }
+
+  /* Timeline adjustment for mobile (convert to single-column) */
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 0;
+    text-align: left !important;
+  }
+  
+  .timeline-item::after {
+    left: 12px;
+    right: auto !important;
+  }
+  
+  .timeline-item.right {
+    left: 0;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile Phones (max-width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  
+  .header-top {
+    display: none; /* Hide header top details on smallest devices */
+  }
+  
+  .main-header {
+    height: 65px;
+  }
+  
+  .logo-img {
+    height: 40px;
+  }
+  
+  .logo-title {
+    font-size: 1rem;
+  }
+  
+  .logo-subtitle {
+    font-size: 0.6rem;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .principal-text-area {
+    padding: 2rem 1.25rem;
+  }
+  
+  .section-title {
+    font-size: 1.85rem;
+  }
+  
+  .btn {
+    width: 100%;
+  }
+}

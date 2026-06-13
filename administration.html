@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read full welcome messages, qualifications, and educational philosophies of the Principal and Vice-Principal of GHSS Nara Amazai Haripur.">
+  <title>Administration - Government Higher Secondary School (GHSS) Nara Amazai Haripur</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <!-- Main Sticky Header (Navbar injected by common.js) -->
+  <header id="main-header" class="main-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--text-white); text-align: center;">
+      <div class="container animate-fade-in">
+        <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.5rem;">School Administration</h1>
+        <p style="font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">Meet the leadership shaping the educational path and student success at GHSS Nara Amazai.</p>
+      </div>
+    </section>
+
+    <!-- Principal Profile Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Leadership Message</span>
+          <h2 class="section-title">Message from the Principal</h2>
+        </div>
+        
+        <div class="principal-message-card" style="box-shadow: var(--shadow-lg);" id="full-principal-card">
+          <div class="principal-img-area">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=600" alt="Principal Photo" id="full-principal-photo" onerror="this.src='https://placehold.co/400x500/1a3a6b/ffffff?text=Principal'">
+          </div>
+          <div class="principal-text-area" style="padding: 3rem 4rem;">
+            <div style="margin-bottom: 1.5rem;">
+              <h3 style="font-size: 1.8rem; color: var(--primary-color); margin-bottom: 0.25rem;" id="full-principal-name">Loading...</h3>
+              <span class="badge badge-accent" id="full-principal-qual">Loading...</span>
+            </div>
+            <i class="fas fa-quote-left quote-icon" style="margin-bottom: 1rem;"></i>
+            <div id="full-principal-msg-body" style="font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary); white-space: pre-line;">
+              Loading full message text...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vice Principal Profile Section -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Academic Oversight</span>
+          <h2 class="section-title">Message from the Vice Principal</h2>
+        </div>
+        
+        <div class="principal-message-card" style="flex-direction: row-reverse; box-shadow: var(--shadow-lg);" id="full-vp-card">
+          <div class="principal-img-area">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=600" alt="Vice Principal Photo" id="full-vp-photo" onerror="this.src='https://placehold.co/400x500/1a3a6b/ffffff?text=Vice+Principal'">
+          </div>
+          <div class="principal-text-area" style="padding: 3rem 4rem;">
+            <div style="margin-bottom: 1.5rem;">
+              <h3 style="font-size: 1.8rem; color: var(--primary-color); margin-bottom: 0.25rem;" id="full-vp-name">Loading...</h3>
+              <span class="badge badge-accent" id="full-vp-qual">Loading...</span>
+            </div>
+            <i class="fas fa-quote-left quote-icon" style="margin-bottom: 1rem;"></i>
+            <div id="full-vp-msg-body" style="font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary); white-space: pre-line;">
+              Loading full message text...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Footer injected by common.js) -->
+  <footer id="main-footer"></footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/common.js"></script>
+  <script type="module" src="./js/administration.js"></script>
+</body>
+</html>
